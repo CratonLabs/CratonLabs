@@ -16,7 +16,7 @@ Craton Labs is a pre-incorporation B2B AI startup building compliance-ready AI f
 ## Links
 
 - **Website:** craton-labs.com
-- **Email:** hello@cratonlabs.com
+- **Email:** hello@craton-labs.com
 
 ---
 
